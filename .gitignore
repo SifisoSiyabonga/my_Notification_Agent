@@ -1,0 +1,9 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets and personal data: never commit these
+.env
+credentials.json
+token.json
+seen.json
